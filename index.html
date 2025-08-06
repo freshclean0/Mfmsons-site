@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MFM & Sons | General Contractors</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; color: #222; line-height: 1.6; background-color: #f9f9f9; }
+    header {
+      background: url('https://source.unsplash.com/1600x600/?construction') no-repeat center center/cover;
+      height: 80vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    header h1 { font-size: 3rem; background-color: rgba(0,0,0,0.6); padding: 1rem; }
+    nav {
+      background: #333;
+      padding: 1rem;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 4rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+    .card {
+      background: white;
+      padding: 1.5rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>MFM & Sons Construction</h1>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>MFM & Sons is a trusted general contractor serving the region with excellence in commercial and residential construction. With years of experience and a commitment to quality, we bring your visions to life — on time and on budget.</p>
+  </section>
+
+  <section id="services">
+    <h2>Recent Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?building,construction" alt="Project 1">
+        <h3>Retail Buildout</h3>
+        <p>Full interior demolition and fit-out of commercial retail space in urban area.</p>
+      </div>
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?office,construction" alt="Project 2">
+        <h3>Office Renovation</h3>
+        <p>Modernizing an outdated office building while preserving historic architecture.</p>
+      </div>
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?warehouse" alt="Project 3">
+        <h3>Warehouse Expansion</h3>
+        <p>Structural addition with loading dock and high-bay racking infrastructure.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>📍 Based in [Your City] | 📞 (123) 456‑7890 | ✉️ info@mfmsons.com</p>
+    <p>Let’s talk about your next project. We’re ready to build.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 MFM & Sons. Built with care.</p>
+  </footer>
+
+</body>
+</html>
